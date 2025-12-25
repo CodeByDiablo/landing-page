@@ -2,9 +2,7 @@
 
 A responsive, grid-based landing page template designed for a fashion or lifestyle brand. This project demonstrates the use of CSS Grid for complex layouts and media queries for mobile responsiveness.
 
-## 📸 Preview
-
-*(Placeholder: Add a screenshot of your landing page here, e.g., `![Project Screenshot](./screenshot.png)`)*
+### 🔴 [View Live Demo](https://codebydiablo.github.io/landing-page/)
 
 ## 📄 Description
 
